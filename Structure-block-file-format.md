@@ -1,6 +1,11 @@
 # Structure block file format
 
  * http://minecraft.gamepedia.com/Structure_block_file_format
+ * http://minecraft.gamepedia.com/NBT_format
+
+## Dump
+
+ * https://github.com/koseki/mindcraft/blob/master/src/wordset/bin/dump-nbt.rb
 
 ```yaml
 - ''
