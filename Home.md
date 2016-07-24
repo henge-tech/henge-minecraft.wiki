@@ -1,1 +1,1 @@
- * [StructureBlockFileFormat]
+ * [[Structure block file format]]
